@@ -1,0 +1,21 @@
+[project]
+name = "aero-vision-ball-sandbox"
+version = "0.1.0"
+description = "Educational CV engineering sandbox for YOLO dataset parsing, IoU calculation, augmentation pipelines, and live inference with golf ball tracking"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ultralytics>=8.2.0",
+    "opencv-python>=4.9.0",
+    "numpy>=1.26.0",
+    "matplotlib>=3.8.0",
+    "streamlit>=1.35.0",
+    "inference-sdk>=0.9.0",
+    "roboflow>=1.1.0",
+    "python-dotenv>=1.0.0",
+    "pillow>=10.0.0",
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+aero-vision = "main:main"
